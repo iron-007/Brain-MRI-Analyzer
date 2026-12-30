@@ -1,0 +1,13 @@
+tensorflow
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+fastapi
+uvicorn
+python-multipart
+pillow
+groq
+python-dotenv

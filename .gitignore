@@ -1,0 +1,31 @@
+# Environments
+venv/
+env/
+.env
+
+# # Datasets and Data
+# dataset/
+# *.csv
+# *.zip
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Deep Learning Weights/Models
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
